@@ -10,7 +10,7 @@ Runs three searches: W2 web development, W2 project management, and freelance/co
 ## Working Directory
 
 All file operations are relative to this droid's folder:
-`~/dev/_docs/20_Projects/_robots/001droid/`
+`~/dev/_docs/20_Projects/Droids/001droid/`
 
 ---
 
