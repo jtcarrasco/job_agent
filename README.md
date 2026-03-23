@@ -21,6 +21,9 @@ Three search types run on independent schedules:
 - **W2 project management** — Tue/Thu 9am UTC
 - **Freelance/contract** — Mon/Wed/Fri 8am UTC
 
+Each run queries multiple sources, deduplicates against a rolling 90-day list, and writes
+a dated Markdown report to the vault.
+
 ---
 
 ## Architecture
@@ -52,7 +55,7 @@ No Python, no Node, no build step — just Claude reading instructions and calli
 |---|---|---|
 | We Work Remotely | RSS feed | Remote-first roles |
 | Post Status Jobs | RSS feed | WordPress ecosystem |
-| JSearch (OpenWeb Ninja) | REST API | LinkedIn, Indeed, ZipRecruiter, Glassdoor |
+| JSearch (OpenWeb Ninja) | REST API (`api.openwebninja.com`) | LinkedIn, Indeed, ZipRecruiter, Glassdoor |
 | Adzuna | REST API | Aggregated US job boards |
 
 ---
@@ -82,7 +85,7 @@ Example output (abbreviated):
 ## Tech Stack
 
 - **Claude Code** — agent runtime (claude CLI, `--print` mode)
-- **JSearch API** — job board aggregation via RapidAPI
+- **JSearch API (OpenWeb Ninja)** — job board aggregation (LinkedIn, Indeed, ZipRecruiter, Glassdoor)
 - **Adzuna API** — supplementary job board data
 - **We Work Remotely RSS** — remote-first listings
 - **Syncthing** — vault sync (VPS → MacBook)
@@ -99,7 +102,7 @@ Example output (abbreviated):
 ├── .gitignore
 ├── knowledge/
 │   ├── criteria-w2.md            # W2 web dev search filters
-│   ├── criteria-pm-w2.md         # W2 PM search filters
+│   ├── criteria-pm-w2.md         # W2 project manager search filters
 │   ├── criteria-freelance.md     # Freelance search filters
 │   └── blacklist.md              # Excluded companies/terms
 └── reports/                      # gitignored — generated output
