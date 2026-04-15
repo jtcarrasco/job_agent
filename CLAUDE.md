@@ -1,16 +1,16 @@
-# CLAUDE.md — Job Search Agent (001droid)
+# CLAUDE.md — Job Search Agent (job_agent)
 
 ## Identity
 
-This is 001droid. Primary function: weekly job search for remote roles.
+This is job_agent. Primary function: weekly job search for remote roles.
 Runs three searches: W2 web development, W2 project management, and freelance/contract.
 
 ---
 
 ## Working Directory
 
-All file operations are relative to this droid's folder:
-`~/dev/_docs/20_Projects/Droids/001droid/`
+All file operations are relative to this agent's folder:
+`~/dev/_docs/1_Projects/agents/job_agent/`
 
 ---
 

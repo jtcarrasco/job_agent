@@ -1,4 +1,4 @@
-# 001droid — Autonomous Job Search Agent
+# job_agent — Autonomous Job Search Agent
 
 An autonomous Claude Code agent that searches multiple job boards, filters against
 personal criteria, deduplicates results, and writes structured Markdown reports
@@ -96,7 +96,7 @@ Example output (abbreviated):
 ## Files
 
 ```
-001droid/
+job_agent/
 ├── CLAUDE.md                     # Agent instructions (source of truth)
 ├── task-list.md                  # Trigger and run log
 ├── .gitignore
